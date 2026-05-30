@@ -1,0 +1,7 @@
+# Generated Game Boy Advance ROM/build output
+gba/*.gba
+gba/*.elf
+gba/*.o
+
+# Optional packaged ROM download from cloud workspaces
+ascii_racer_gba.zip
