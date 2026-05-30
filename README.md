@@ -67,7 +67,6 @@ This repository also includes **ASCII Racer**, a tiny Game Boy Advance racing ga
 - `gba/startup.S` — GBA header and startup entry point.
 - `gba/build_gba.sh` — rebuilds the ROM with Clang/LLD, patches the GBA header checksum, and fails if the generated ROM exceeds 32 MiB.
 - `make_gba_download.sh` — Codex Cloud helper that builds the ROM and creates `ascii_racer_gba.zip` for download.
-- `.devcontainer/` — GitHub Codespaces configuration that installs the Clang/LLVM tools needed to build the ROM.
 
 ### Get the `.gba` file
 
@@ -79,9 +78,7 @@ The ROM binary is intentionally not stored in Git. To get the playable file, clo
 
 That command creates `gba/ascii_racer.gba` on your machine. Open that generated file in a Game Boy Advance emulator or copy it to compatible flash-cart hardware.
 
-### Get the file from GitHub Codespaces or another cloud workspace
-
-GitHub Codespaces is supported by the included `.devcontainer` setup. When the codespace is created, it installs `clang`, `ld.lld`, `llvm-objcopy`, and `python3`. If you opened the codespace before this file existed, run **Codespaces: Rebuild Container** from the command palette, or run `./.devcontainer/setup-gba-tools.sh` from the repo root.
+### Get the file from a cloud workspace
 
 If you are using a cloud editor or hosted terminal, such as GitHub Codespaces, Replit, Gitpod, or another browser-based workspace:
 
@@ -102,7 +99,7 @@ If you are using a cloud editor or hosted terminal, such as GitHub Codespaces, R
 
 You can also download the generated file named `gba/ascii_racer.gba` directly from the workspace file browser if your cloud editor supports single-file downloads.
 
-If the build command says `clang`, `ld.lld`, or `llvm-objcopy` is missing in GitHub Codespaces, rebuild the dev container or run `./.devcontainer/setup-gba-tools.sh`; in other cloud environments, install LLVM/Clang and then run `./gba/build_gba.sh` again.
+If the build command says `clang`, `ld.lld`, or `llvm-objcopy` is missing, install LLVM/Clang in that cloud environment, then run `./gba/build_gba.sh` again.
 
 Controls:
 - **Left / Right** — move the `/#\` car.
